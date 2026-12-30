@@ -1,0 +1,6 @@
+streamlit>=1.49
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+jupyter
